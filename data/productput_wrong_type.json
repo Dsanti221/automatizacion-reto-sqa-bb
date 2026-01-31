@@ -1,0 +1,7 @@
+{
+  "title": "Producto PUT Test",
+  "price": 30,
+  "description": 999777,
+  "image": "https://i.pravatar.cc",
+  "category": "electronics"
+}

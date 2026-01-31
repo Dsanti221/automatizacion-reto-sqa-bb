@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "title": "Producto Test",
+  "price": 20,
+  "description": 12345,
+  "image": "https://i.pravatar.cc",
+  "category": "electronics"
+}

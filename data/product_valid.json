@@ -1,0 +1,8 @@
+{
+  "id": 1,
+  "title": "Producto correcto",
+  "price": 0.1,
+  "description": "producto descripcion correcta",
+  "category": "categoria",
+  "image": "http://example.com"
+}

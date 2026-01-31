@@ -1,0 +1,9 @@
+{
+  "id": 1,
+  "title": "Producto Test",
+  "price": 20,
+  "description": "Producto con campo extra",
+  "image": "https://i.pravatar.cc",
+  "category": "electronics",
+  "unexpectedField": "no debería existir"
+}
