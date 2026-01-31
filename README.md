@@ -8,7 +8,7 @@ Este proyecto contiene la automatización del reto propuesto para ingreso a banc
 - Robot Framework 7.3.2
 - SeleniumLibrary 6.7.1
 - Selenium 4.35.0
-
+- Patrón de diseño orientado a palabras clave.
 ---
 
 ## 📂 Estructura del proyecto
