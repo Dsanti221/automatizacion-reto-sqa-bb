@@ -8,10 +8,11 @@ Resource    ../Resources/keywords.robot
 *** Test Cases ***
 Delete Existing Product
     [Documentation]    CP1 Eliminar un producto correctamente
-    Create Session To FakeStore
+    Given Create Session To FakeStore
+    #When deleting product with id 1
     ${response}=    DELETE On Session    fakestore    /products/1
-    Should Be Equal As Integers    ${response.status_code}    200
-    Log    ${response.json()}
+    Then Should Be Equal As Integers    ${response.status_code}    200
+    And Log     ${response.json()}
 
 Delete Product With Nonexistent Id
     [Documentation]    CP2 Eliminar producto con ID inexistente

@@ -8,10 +8,11 @@ Resource    ../Resources/keywords.robot
 *** Test Cases ***
 Get All Products Successfully
     [Documentation]    CP4 Obtener todos los productos correctamente
-    Create Session To FakeStore
+    Given Create Session To FakeStore
+    #When get products
     ${response}=    GET On Session    fakestore    /products
-    Should Be Equal As Integers    ${response.status_code}    200
-    Log    ${response.json()}
+    Then Should Be Equal As Integers    ${response.status_code}    200
+    And Log    ${response.json()}
 
 Get Product With Nonexistent Numeric Id
     [Documentation]    CP5 Obtener producto con ID numérico inexistente

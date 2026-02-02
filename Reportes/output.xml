@@ -1,418 +1,418 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-01-31T10:42:24.107393" rpa="false" schemaversion="5">
+<robot generator="Robot 7.3.2 (Python 3.13.7 on win32)" generated="2026-02-02T09:02:10.459220" rpa="false" schemaversion="5">
 <suite id="s1" name="Test Case Back" source="C:\Users\PCSTT\Documents\AutomatizacionReto\Test_Case_Back">
 <suite id="s1-s1" name="Delete Products" source="C:\Users\PCSTT\Documents\AutomatizacionReto\Test_Case_Back\delete_products.robot">
 <test id="s1-s1-t1" name="Delete Existing Product" line="9">
-<kw name="Create Session To FakeStore" owner="keywords">
+<kw name="Given Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:24.902632" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:11.023406" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:24.902164" elapsed="0.001067"/>
+<status status="PASS" start="2026-02-02T09:02:11.023112" elapsed="0.000657"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:24.899573" elapsed="0.003958"/>
+<status status="PASS" start="2026-02-02T09:02:11.021547" elapsed="0.002414"/>
 </kw>
 <kw name="DELETE On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:25.252134" level="INFO">DELETE Request : url=https://fakestoreapi.com/products/1 
+<msg time="2026-02-02T09:02:11.379110" level="INFO">DELETE Request : url=https://fakestoreapi.com/products/1 
  path_url=/products/1 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:25.252484" level="INFO">DELETE Response : url=https://fakestoreapi.com/products/1 
+<msg time="2026-02-02T09:02:11.379330" level="INFO">DELETE Response : url=https://fakestoreapi.com/products/1 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:25 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"16d-ryVvNeDR+OwaJd+i2vi/OPo/G4Y"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=JW5iSOC9zOCm9EqhRGDwtGQFb0K6jwTWiWei3cKN%2BkD0paWhV2%2Bi5qc3a8xRmMKJV54M0ED77KQxna5a43K%2B7q6FYb5K7v03FdIcSXMWhz8%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a519e0b1974bc-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:11 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"16d-ryVvNeDR+OwaJd+i2vi/OPo/G4Y"', 'x-powered-by': 'Express', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=GPPtHwUzYuY1fEm3lSmZlg%2F9JO%2FD6Wl3%2FtFluAvyEJEi84rDh57N7Ma%2FYh4Q2%2FDuLBw7Jth%2F8muTMizxHEr3DZOWi7wgOYX51QxD4FKCuCI%3D"}]}', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a398c1919f186-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"id":1,"title":"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops","price":109.95,"description":"Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday","category":"men's clothing","image":"https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png","rating":{"rate":3.9,"count":120}} 
  </msg>
-<msg time="2026-01-31T10:42:25.252665" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:11.379432" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:25.253328" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:11.379807" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/1</arg>
 <doc>Sends a DELETE request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:24.904070" elapsed="0.349355"/>
+<status status="PASS" start="2026-02-02T09:02:11.024304" elapsed="0.355549"/>
 </kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-01-31T10:42:25.255418" level="INFO">Argument types are:
+<kw name="Then Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-02T09:02:11.380994" level="INFO">Argument types are:
 &lt;class 'int'&gt;
 &lt;class 'str'&gt;</msg>
 <arg>${response.status_code}</arg>
 <arg>200</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.254062" elapsed="0.001561"/>
+<status status="PASS" start="2026-02-02T09:02:11.380254" elapsed="0.000841"/>
 </kw>
-<kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:25.257540" level="INFO">{'id': 1, 'title': 'Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops', 'price': 109.95, 'description': 'Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png', 'rating': {'rate': 3.9, 'count': 120}}</msg>
+<kw name="And Log" owner="BuiltIn">
+<msg time="2026-02-02T09:02:11.382070" level="INFO">{'id': 1, 'title': 'Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops', 'price': 109.95, 'description': 'Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png', 'rating': {'rate': 3.9, 'count': 120}}</msg>
 <arg>${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.256231" elapsed="0.001458"/>
+<status status="PASS" start="2026-02-02T09:02:11.381435" elapsed="0.000706"/>
 </kw>
 <doc>CP1 Eliminar un producto correctamente</doc>
-<status status="PASS" start="2026-01-31T10:42:24.897881" elapsed="0.360369"/>
+<status status="PASS" start="2026-02-02T09:02:11.020334" elapsed="0.362093"/>
 </test>
-<test id="s1-s1-t2" name="Delete Product With Nonexistent Id" line="16">
+<test id="s1-s1-t2" name="Delete Product With Nonexistent Id" line="17">
 <kw name="Validate Invalid Product Deletion" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:25.262558" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:11.384821" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:25.262214" elapsed="0.000732"/>
+<status status="PASS" start="2026-02-02T09:02:11.384617" elapsed="0.000414"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:25.261716" elapsed="0.001433"/>
+<status status="PASS" start="2026-02-02T09:02:11.384345" elapsed="0.000791"/>
 </kw>
 <kw name="DELETE On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:25.603373" level="INFO">DELETE Request : url=https://fakestoreapi.com/products/99999999999999999 
+<msg time="2026-02-02T09:02:11.724622" level="INFO">DELETE Request : url=https://fakestoreapi.com/products/99999999999999999 
  path_url=/products/99999999999999999 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:25.603574" level="INFO">DELETE Response : url=https://fakestoreapi.com/products/99999999999999999 
+<msg time="2026-02-02T09:02:11.724736" level="INFO">DELETE Response : url=https://fakestoreapi.com/products/99999999999999999 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:25 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=y6IauowWygcG8zrt1a6MZI8WUB8A281X9gE3klGUC077naxEoKOrwPwsVT89uZLZFLuxNBG8qNGrwUZnEiM6tRdzV6HWwHZ74gANsH0375w%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a51a04ab913a9-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:11 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'x-powered-by': 'Express', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1VDZMrP%2BZzOJ6mI8j39fXj0jn%2Fvkzsc32NCP2JtRyIpuIQdOhQ6TbQKE8sldtyAJU92pklvw8j6jbgE0oaFIyDnY9DDBq2Zx6GQoPnrxFIw%3D"}]}', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a398e388cb7d3-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:25.603741" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:11.724843" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:25.604336" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:11.725280" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/${product_id}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a DELETE request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.263565" elapsed="0.340865"/>
+<status status="PASS" start="2026-02-02T09:02:11.385246" elapsed="0.340084"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 200">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:25.607626" level="INFO">ATENCIÓN BUG: API elimina producto inválido -&gt; 99999999999999999</msg>
+<msg time="2026-02-02T09:02:11.726487" level="INFO">ATENCIÓN BUG: API elimina producto inválido -&gt; 99999999999999999</msg>
 <arg>ATENCIÓN BUG: API elimina producto inválido -&gt; ${product_id}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.607030" elapsed="0.000841"/>
+<status status="PASS" start="2026-02-02T09:02:11.726247" elapsed="0.000333"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:25.604871" elapsed="0.003157"/>
+<status status="PASS" start="2026-02-02T09:02:11.725526" elapsed="0.001127"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400 or ${response.status_code} == 404">
 <kw name="Log" owner="BuiltIn">
 <arg>OK: API rechaza correctamente eliminación inválida</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:25.608506" elapsed="0.000435"/>
+<status status="NOT RUN" start="2026-02-02T09:02:11.727096" elapsed="0.000045"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:25.609341" elapsed="0.000088"/>
+<status status="NOT RUN" start="2026-02-02T09:02:11.727282" elapsed="0.000038"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:25.608166" elapsed="0.001374"/>
+<status status="NOT RUN" start="2026-02-02T09:02:11.726720" elapsed="0.000658"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en DELETE: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:25.610101" elapsed="0.000074"/>
+<status status="NOT RUN" start="2026-02-02T09:02:11.727554" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:25.609805" elapsed="0.000478"/>
+<status status="NOT RUN" start="2026-02-02T09:02:11.727434" elapsed="0.000213"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:25.604692" elapsed="0.005677"/>
+<status status="PASS" start="2026-02-02T09:02:11.725479" elapsed="0.002213"/>
 </if>
 <arg>${ID_INEXISTENTE}</arg>
 <doc>Esta keyword sirve para validar el metodo delete cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:25.260924" elapsed="0.349602"/>
+<status status="PASS" start="2026-02-02T09:02:11.383907" elapsed="0.343864"/>
 </kw>
 <doc>CP2 Eliminar producto con ID inexistente</doc>
-<status status="PASS" start="2026-01-31T10:42:25.259447" elapsed="0.351698"/>
+<status status="PASS" start="2026-02-02T09:02:11.383047" elapsed="0.345064"/>
 </test>
-<test id="s1-s1-t3" name="Delete Product With Invalid Id Format" line="20">
+<test id="s1-s1-t3" name="Delete Product With Invalid Id Format" line="21">
 <kw name="Validate Invalid Product Deletion" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:25.615665" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:11.730531" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:25.615247" elapsed="0.000831"/>
+<status status="PASS" start="2026-02-02T09:02:11.730323" elapsed="0.000382"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:25.614666" elapsed="0.001648"/>
+<status status="PASS" start="2026-02-02T09:02:11.730051" elapsed="0.000742"/>
 </kw>
 <kw name="DELETE On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:25.950890" level="INFO">DELETE Request : url=https://fakestoreapi.com/products/XYZ#* 
+<msg time="2026-02-02T09:02:12.297719" level="INFO">DELETE Request : url=https://fakestoreapi.com/products/XYZ#* 
  path_url=/products/XYZ 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '0'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:25.951092" level="INFO">DELETE Response : url=https://fakestoreapi.com/products/XYZ#* 
+<msg time="2026-02-02T09:02:12.297838" level="INFO">DELETE Response : url=https://fakestoreapi.com/products/XYZ#* 
  status=400, reason=Bad Request 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:25 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '60', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"3c-qDWc7CBSCdcHfGFZgGwxOqVw5sM"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=migIODgFzdBenhqx3GF8%2FqxZI1VfASeDK1YNaHvpMh%2FfOqq6lJjeeIpvlMH8cI7MTjScL7fJpG9bPHBgJMc1lOd%2FoMBfVSp%2F%2B5AuVy0QHpI%3D"}]}', 'Server': 'cloudflare', 'CF-RAY': '9c6a51a26886dd78-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:12 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '60', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"3c-qDWc7CBSCdcHfGFZgGwxOqVw5sM"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Nt0Z8yasD%2FgvjX0%2FgQK3vwlEledxcLzBWqXj3dMbuyoE2gkzkZJMyyQaHZ5pf0GGGvUlBeo5kTFI723wBqjgbCM0L8gWovR%2FjpE%2FgypzQgQ%3D"}]}', 'Server': 'cloudflare', 'CF-RAY': '9c7a39905c41341d-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"status":"error","message":"product id should be provided"} 
  </msg>
-<msg time="2026-01-31T10:42:25.951241" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:12.297921" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:25.951848" level="INFO">${response} = &lt;Response [400]&gt;</msg>
+<msg time="2026-02-02T09:02:12.298394" level="INFO">${response} = &lt;Response [400]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/${product_id}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a DELETE request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.616628" elapsed="0.335314"/>
+<status status="PASS" start="2026-02-02T09:02:11.730907" elapsed="0.567539"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 200">
 <kw name="Log" owner="BuiltIn">
 <arg>ATENCIÓN BUG: API elimina producto inválido -&gt; ${product_id}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:25.953498" elapsed="0.000087"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.299351" elapsed="0.000049"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:25.952255" elapsed="0.001448"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.298626" elapsed="0.000843"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400 or ${response.status_code} == 404">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:25.955704" level="INFO">OK: API rechaza correctamente eliminación inválida</msg>
+<msg time="2026-02-02T09:02:12.300609" level="INFO">OK: API rechaza correctamente eliminación inválida</msg>
 <arg>OK: API rechaza correctamente eliminación inválida</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.955445" elapsed="0.000384"/>
+<status status="PASS" start="2026-02-02T09:02:12.300454" elapsed="0.000224"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:25.957050" level="INFO">Response body: {'status': 'error', 'message': 'product id should be provided'}</msg>
+<msg time="2026-02-02T09:02:12.301387" level="INFO">Response body: {'status': 'error', 'message': 'product id should be provided'}</msg>
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.956085" elapsed="0.001083"/>
+<status status="PASS" start="2026-02-02T09:02:12.300846" elapsed="0.000606"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:25.953806" elapsed="0.003477"/>
+<status status="PASS" start="2026-02-02T09:02:12.299524" elapsed="0.001992"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en DELETE: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:25.957606" elapsed="0.000067"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.301719" elapsed="0.000052"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:25.957380" elapsed="0.000400"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.301571" elapsed="0.000263"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:25.952192" elapsed="0.005676"/>
+<status status="PASS" start="2026-02-02T09:02:12.298589" elapsed="0.003294"/>
 </if>
 <arg>${ID_NO_NUMERICO}</arg>
 <doc>Esta keyword sirve para validar el metodo delete cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:25.613838" elapsed="0.344159"/>
+<status status="PASS" start="2026-02-02T09:02:11.729626" elapsed="0.572333"/>
 </kw>
 <doc>CP3 Eliminar producto con ID con formato inválido</doc>
-<status status="PASS" start="2026-01-31T10:42:25.612403" elapsed="0.346126"/>
+<status status="PASS" start="2026-02-02T09:02:11.728857" elapsed="0.573875"/>
 </test>
 <doc>Pruebas de API con Robot Framework - Reto - David Santiago Vallejo Gaitan</doc>
-<status status="PASS" start="2026-01-31T10:42:24.178257" elapsed="1.781727"/>
+<status status="PASS" start="2026-02-02T09:02:10.503569" elapsed="1.800159"/>
 </suite>
 <suite id="s1-s2" name="Get Products" source="C:\Users\PCSTT\Documents\AutomatizacionReto\Test_Case_Back\get_products.robot">
 <test id="s1-s2-t1" name="Get All Products Successfully" line="9">
-<kw name="Create Session To FakeStore" owner="keywords">
+<kw name="Given Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:25.980507" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:12.315621" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:25.980027" elapsed="0.000928"/>
+<status status="PASS" start="2026-02-02T09:02:12.315439" elapsed="0.000380"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:25.979191" elapsed="0.001991"/>
+<status status="PASS" start="2026-02-02T09:02:12.315084" elapsed="0.000840"/>
 </kw>
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:26.309828" level="INFO">GET Request : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:12.624703" level="INFO">GET Request : url=https://fakestoreapi.com/products 
  path_url=/products 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:26.310137" level="INFO">GET Response : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:12.624904" level="INFO">GET Response : url=https://fakestoreapi.com/products 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:26 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"2990-lZ2o94A2EDKiYW3/6/3oI74HHkw"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=3KA5o5HtAd%2BywMLLbZumfEN4OKECU5dqo5eByyPHmFKN%2B6FlOjjMxwJcCnaOceIqdppKYf08%2Fnl8hp6LhQVncYbTkinrPshh932cX0p6W4g%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a51a4a9254065-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:12 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"2990-lZ2o94A2EDKiYW3/6/3oI74HHkw"', 'x-powered-by': 'Express', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=yH0dvPSkCNRQxVPkDiqL99lsFqvMb%2FDtSq%2BfqWq4WntDVkdNP2veVI5GG4yC3nPnCEN3C%2FjxzMOg185lzJ%2BUPULBQ0RdbHP77Z591pMKr4g%3D"}]}', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a3993ede9b989-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body=[{"id":1,"title":"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops","price":109.95,"description":"Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday","category":"men's clothing","image":"https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png","rating":{"rate":3.9,"count":120}},{"id":2,"title":"Mens Casual Premium Slim Fit T-Shirts ","price":22.3,"description":"Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight &amp; soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.","category":"men's clothing","image":"https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png","rating":{"rate":4.1,"count":259}},{"id":3,"title":"Mens Cotton Jacket","price":55.99,"description":"great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.","category":"men's clothing","image":"https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png","rating":{"rate":4.7,"count":500}},{"id":4,"title":"Mens Casual Slim Fit","price":15.99,"description":"The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.","category":"men's clothing","image":"https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png","rating":{"rate":2.1,"count":430}},{"id":5,"title":"John Hardy Women's Legends Naga Gold &amp; Silver Dragon Station Chain Bracelet","price":695,"description":"From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.","category":"jewelery","image":"https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png","rating":{"rate":4.6,"count":400}},{"id":6,"title":"Solid Gold Petite Micropave ","price":168,"description":"Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.","category":"jewelery","image":"https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png","rating":{"rate":3.9,"count":70}},{"id":7,"title":"White Gold Plated Princess","price":9.99,"description":"Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...","category":"jewelery","image":"https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png","rating":{"rate":3,"count":400}},{"id":8,"title":"Pierced Owl Rose Gold Plated Stainless Steel Double","price":10.99,"description":"Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel","category":"jewelery","image":"https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png","rating":{"rate":1.9,"count":100}},{"id":9,"title":"WD 2TB Elements Portable External Hard Drive - USB 3.0 ","price":64,"description":"USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system","category":"electronics","image":"https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png","rating":{"rate":3.3,"count":203}},{"id":10,"title":"SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s","price":109,"description":"Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)","category":"electronics","image":"https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png","rating":{"rate":2.9,"count":470}},{"id":11,"title":"Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5","price":109,"description":"3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking &amp; Correction) to provide the optimized performance and enhanced reliability.","category":"electronics","image":"https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png","rating":{"rate":4.8,"count":319}},{"id":12,"title":"WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive","price":114,"description":"Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty","category":"electronics","image":"https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png","rating":{"rate":4.8,"count":400}},{"id":13,"title":"Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin","price":599,"description":"21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz","category":"electronics","image":"https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png","rating":{"rate":2.9,"count":250}},{"id":14,"title":"Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ","price":999.99,"description":"49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag","category":"electronics","image":"https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png","rating":{"rate":2.2,"count":140}},{"id":15,"title":"BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats","price":56.99,"description":"Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates","category":"women's clothing","image":"https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png","rating":{"rate":2.6,"count":235}},{"id":16,"title":"Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket","price":29.95,"description":"100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON","category":"women's clothing","image":"https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png","rating":{"rate":2.9,"count":340}},{"id":17,"title":"Rain Jacket Women Windbreaker Striped Climbing Raincoats","price":39.99,"description":"Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.","category":"women's clothing","image":"https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png","rating":{"rate":3.8,"count":679}},{"id":18,"title":"MBJ Women's Solid Short Sleeve Boat Neck V ","price":9.85,"description":"95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem","category":"women's clothing","image":"https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png","rating":{"rate":4.7,"count":130}},{"id":19,"title":"Opna Women's Short Sleeve Moisture","price":7.95,"description":"100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash &amp; Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, ... (set the log level to DEBUG or TRACE to see the full content) 
  </msg>
-<msg time="2026-01-31T10:42:26.310778" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:12.626122" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:26.311435" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:12.626471" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:25.981801" elapsed="0.329726"/>
+<status status="PASS" start="2026-02-02T09:02:12.316228" elapsed="0.310289"/>
 </kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-01-31T10:42:26.313352" level="INFO">Argument types are:
+<kw name="Then Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-02T09:02:12.627698" level="INFO">Argument types are:
 &lt;class 'int'&gt;
 &lt;class 'str'&gt;</msg>
 <arg>${response.status_code}</arg>
 <arg>200</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-01-31T10:42:26.312189" elapsed="0.001324"/>
+<status status="PASS" start="2026-02-02T09:02:12.626905" elapsed="0.000893"/>
 </kw>
-<kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:26.315672" level="INFO">[{'id': 1, 'title': 'Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops', 'price': 109.95, 'description': 'Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png', 'rating': {'rate': 3.9, 'count': 120}}, {'id': 2, 'title': 'Mens Casual Premium Slim Fit T-Shirts ', 'price': 22.3, 'description': 'Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight &amp; soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png', 'rating': {'rate': 4.1, 'count': 259}}, {'id': 3, 'title': 'Mens Cotton Jacket', 'price': 55.99, 'description': 'great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png', 'rating': {'rate': 4.7, 'count': 500}}, {'id': 4, 'title': 'Mens Casual Slim Fit', 'price': 15.99, 'description': 'The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png', 'rating': {'rate': 2.1, 'count': 430}}, {'id': 5, 'title': "John Hardy Women's Legends Naga Gold &amp; Silver Dragon Station Chain Bracelet", 'price': 695, 'description': "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.", 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 4.6, 'count': 400}}, {'id': 6, 'title': 'Solid Gold Petite Micropave ', 'price': 168, 'description': 'Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.', 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 3.9, 'count': 70}}, {'id': 7, 'title': 'White Gold Plated Princess', 'price': 9.99, 'description': "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...", 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 3, 'count': 400}}, {'id': 8, 'title': 'Pierced Owl Rose Gold Plated Stainless Steel Double', 'price': 10.99, 'description': 'Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel', 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 1.9, 'count': 100}}, {'id': 9, 'title': 'WD 2TB Elements Portable External Hard Drive - USB 3.0 ', 'price': 64, 'description': 'USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png', 'rating': {'rate': 3.3, 'count': 203}}, {'id': 10, 'title': 'SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s', 'price': 109, 'description': 'Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png', 'rating': {'rate': 2.9, 'count': 470}}, {'id': 11, 'title': 'Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5', 'price': 109, 'description': '3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking &amp; Correction) to provide the optimized performance and enhanced reliability.', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png', 'rating': {'rate': 4.8, 'count': 319}}, {'id': 12, 'title': 'WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive', 'price': 114, 'description': "Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty", 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png', 'rating': {'rate': 4.8, 'count': 400}}, {'id': 13, 'title': 'Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin', 'price': 599, 'description': '21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png', 'rating': {'rate': 2.9, 'count': 250}}, {'id': 14, 'title': 'Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ', 'price': 999.99, 'description': '49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png', 'rating': {'rate': 2.2, 'count': 140}}, {'id': 15, 'title': "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats", 'price': 56.99, 'description': 'Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png', 'rating': {'rate': 2.6, 'count': 235}}, {'id': 16, 'title': "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket", 'price': 29.95, 'description': '100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png', 'rating': {'rate': 2.9, 'count': 340}}, {'id': 17, 'title': 'Rain Jacket Women Windbreaker Striped Climbing Raincoats', 'price': 39.99, 'description': "Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.", 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png', 'rating': {'rate': 3.8, 'count': 679}}, {'id': 18, 'title': "MBJ Women's Solid Short Sleeve Boat Neck V ", 'price': 9.85, 'description': '95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png', 'rating': {'rate': 4.7, 'count': 130}}, {'id': 19, 'title': "Opna Women's Short Sleeve Moisture", 'price': 7.95, 'description': '100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash &amp; Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png', 'rating': {'rate': 4.5, 'count': 146}}, {'id': 20, 'title': 'DANVOUY Womens T Shirt Casual Cotton Short', 'price': 12.99, 'description': '95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and has some stretch., Occasion: Casual/Office/Beach/School/Home/Street. Season: Spring,Summer,Autumn,Winter.', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png', 'rating': {'rate': 3.6, 'count': 145}}]</msg>
+<kw name="And Log" owner="BuiltIn">
+<msg time="2026-02-02T09:02:12.629742" level="INFO">[{'id': 1, 'title': 'Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops', 'price': 109.95, 'description': 'Your perfect pack for everyday use and walks in the forest. Stash your laptop (up to 15 inches) in the padded sleeve, your everyday', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/81fPKd-2AYL._AC_SL1500_t.png', 'rating': {'rate': 3.9, 'count': 120}}, {'id': 2, 'title': 'Mens Casual Premium Slim Fit T-Shirts ', 'price': 22.3, 'description': 'Slim-fitting style, contrast raglan long sleeve, three-button henley placket, light weight &amp; soft fabric for breathable and comfortable wearing. And Solid stitched shirts with round neck made for durability and a great fit for casual fashion wear and diehard baseball fans. The Henley style round neckline includes a three-button placket.', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/71-3HjGNDUL._AC_SY879._SX._UX._SY._UY_t.png', 'rating': {'rate': 4.1, 'count': 259}}, {'id': 3, 'title': 'Mens Cotton Jacket', 'price': 55.99, 'description': 'great outerwear jackets for Spring/Autumn/Winter, suitable for many occasions, such as working, hiking, camping, mountain/rock climbing, cycling, traveling or other outdoors. Good gift choice for you or your family member. A warm hearted love to Father, husband or son in this thanksgiving or Christmas Day.', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/71li-ujtlUL._AC_UX679_t.png', 'rating': {'rate': 4.7, 'count': 500}}, {'id': 4, 'title': 'Mens Casual Slim Fit', 'price': 15.99, 'description': 'The color could be slightly different between on the screen and in practice. / Please note that body builds vary by person, therefore, detailed size information should be reviewed below on the product description.', 'category': "men's clothing", 'image': 'https://fakestoreapi.com/img/71YXzeOuslL._AC_UY879_t.png', 'rating': {'rate': 2.1, 'count': 430}}, {'id': 5, 'title': "John Hardy Women's Legends Naga Gold &amp; Silver Dragon Station Chain Bracelet", 'price': 695, 'description': "From our Legends Collection, the Naga was inspired by the mythical water dragon that protects the ocean's pearl. Wear facing inward to be bestowed with love and abundance, or outward for protection.", 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/71pWzhdJNwL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 4.6, 'count': 400}}, {'id': 6, 'title': 'Solid Gold Petite Micropave ', 'price': 168, 'description': 'Satisfaction Guaranteed. Return or exchange any order within 30 days.Designed and sold by Hafeez Center in the United States. Satisfaction Guaranteed. Return or exchange any order within 30 days.', 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/61sbMiUnoGL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 3.9, 'count': 70}}, {'id': 7, 'title': 'White Gold Plated Princess', 'price': 9.99, 'description': "Classic Created Wedding Engagement Solitaire Diamond Promise Ring for Her. Gifts to spoil your love more for Engagement, Wedding, Anniversary, Valentine's Day...", 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/71YAIFU48IL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 3, 'count': 400}}, {'id': 8, 'title': 'Pierced Owl Rose Gold Plated Stainless Steel Double', 'price': 10.99, 'description': 'Rose Gold Plated Double Flared Tunnel Plug Earrings. Made of 316L Stainless Steel', 'category': 'jewelery', 'image': 'https://fakestoreapi.com/img/51UDEzMJVpL._AC_UL640_QL65_ML3_t.png', 'rating': {'rate': 1.9, 'count': 100}}, {'id': 9, 'title': 'WD 2TB Elements Portable External Hard Drive - USB 3.0 ', 'price': 64, 'description': 'USB 3.0 and USB 2.0 Compatibility Fast data transfers Improve PC Performance High Capacity; Compatibility Formatted NTFS for Windows 10, Windows 8.1, Windows 7; Reformatting may be required for other operating systems; Compatibility may vary depending on user’s hardware configuration and operating system', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/61IBBVJvSDL._AC_SY879_t.png', 'rating': {'rate': 3.3, 'count': 203}}, {'id': 10, 'title': 'SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s', 'price': 109, 'description': 'Easy upgrade for faster boot up, shutdown, application load and response (As compared to 5400 RPM SATA 2.5” hard drive; Based on published specifications and internal benchmarking tests using PCMark vantage scores) Boosts burst write performance, making it ideal for typical PC workloads The perfect balance of performance and reliability Read/write speeds of up to 535MB/s/450MB/s (Based on internal testing; Performance may vary depending upon drive capacity, host device, OS and application.)', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/61U7T1koQqL._AC_SX679_t.png', 'rating': {'rate': 2.9, 'count': 470}}, {'id': 11, 'title': 'Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5', 'price': 109, 'description': '3D NAND flash are applied to deliver high transfer speeds Remarkable transfer speeds that enable faster bootup and improved overall system performance. The advanced SLC Cache Technology allows performance boost and longer lifespan 7mm slim design suitable for Ultrabooks and Ultra-slim notebooks. Supports TRIM command, Garbage Collection technology, RAID, and ECC (Error Checking &amp; Correction) to provide the optimized performance and enhanced reliability.', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/71kWymZ+c+L._AC_SX679_t.png', 'rating': {'rate': 4.8, 'count': 319}}, {'id': 12, 'title': 'WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive', 'price': 114, 'description': "Expand your PS4 gaming experience, Play anywhere Fast and easy, setup Sleek design with high capacity, 3-year manufacturer's limited warranty", 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/61mtL65D4cL._AC_SX679_t.png', 'rating': {'rate': 4.8, 'count': 400}}, {'id': 13, 'title': 'Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin', 'price': 599, 'description': '21. 5 inches Full HD (1920 x 1080) widescreen IPS display And Radeon free Sync technology. No compatibility for VESA Mount Refresh Rate: 75Hz - Using HDMI port Zero-frame design | ultra-thin | 4ms response time | IPS panel Aspect ratio - 16: 9. Color Supported - 16. 7 million colors. Brightness - 250 nit Tilt angle -5 degree to 15 degree. Horizontal viewing angle-178 degree. Vertical viewing angle-178 degree 75 hertz', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/81QpkIctqPL._AC_SX679_t.png', 'rating': {'rate': 2.9, 'count': 250}}, {'id': 14, 'title': 'Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED ', 'price': 999.99, 'description': '49 INCH SUPER ULTRAWIDE 32:9 CURVED GAMING MONITOR with dual 27 inch screen side by side QUANTUM DOT (QLED) TECHNOLOGY, HDR support and factory calibration provides stunningly realistic and accurate color and contrast 144HZ HIGH REFRESH RATE and 1ms ultra fast response time work to eliminate motion blur, ghosting, and reduce input lag', 'category': 'electronics', 'image': 'https://fakestoreapi.com/img/81Zt42ioCgL._AC_SX679_t.png', 'rating': {'rate': 2.2, 'count': 140}}, {'id': 15, 'title': "BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats", 'price': 56.99, 'description': 'Note:The Jackets is US standard size, Please choose size as your usual wear Material: 100% Polyester; Detachable Liner Fabric: Warm Fleece. Detachable Functional Liner: Skin Friendly, Lightweigt and Warm.Stand Collar Liner jacket, keep you warm in cold weather. Zippered Pockets: 2 Zippered Hand Pockets, 2 Zippered Pockets on Chest (enough to keep cards or keys)and 1 Hidden Pocket Inside.Zippered Hand Pockets and Hidden Pocket keep your things secure. Humanized Design: Adjustable and Detachable Hood and Adjustable cuff to prevent the wind and water,for a comfortable fit. 3 in 1 Detachable Design provide more convenience, you can separate the coat and inner as needed, or wear it together. It is suitable for different season and help you adapt to different climates', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/51Y5NI-I5jL._AC_UX679_t.png', 'rating': {'rate': 2.6, 'count': 235}}, {'id': 16, 'title': "Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket", 'price': 29.95, 'description': '100% POLYURETHANE(shell) 100% POLYESTER(lining) 75% POLYESTER 25% COTTON (SWEATER), Faux leather material for style and comfort / 2 pockets of front, 2-For-One Hooded denim style faux leather jacket, Button detail on waist / Detail stitching at sides, HAND WASH ONLY / DO NOT BLEACH / LINE DRY / DO NOT IRON', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/81XH0e8fefL._AC_UY879_t.png', 'rating': {'rate': 2.9, 'count': 340}}, {'id': 17, 'title': 'Rain Jacket Women Windbreaker Striped Climbing Raincoats', 'price': 39.99, 'description': "Lightweight perfet for trip or casual wear---Long sleeve with hooded, adjustable drawstring waist design. Button and zipper front closure raincoat, fully stripes Lined and The Raincoat has 2 side pockets are a good size to hold all kinds of things, it covers the hips, and the hood is generous but doesn't overdo it.Attached Cotton Lined Hood with Adjustable Drawstrings give it a real styled look.", 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/71HblAHs5xL._AC_UY879_-2t.png', 'rating': {'rate': 3.8, 'count': 679}}, {'id': 18, 'title': "MBJ Women's Solid Short Sleeve Boat Neck V ", 'price': 9.85, 'description': '95% RAYON 5% SPANDEX, Made in USA or Imported, Do Not Bleach, Lightweight fabric with great stretch for comfort, Ribbed on sleeves and neckline / Double stitching on bottom hem', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/71z3kpMAYsL._AC_UY879_t.png', 'rating': {'rate': 4.7, 'count': 130}}, {'id': 19, 'title': "Opna Women's Short Sleeve Moisture", 'price': 7.95, 'description': '100% Polyester, Machine wash, 100% cationic polyester interlock, Machine Wash &amp; Pre Shrunk for a Great Fit, Lightweight, roomy and highly breathable with moisture wicking fabric which helps to keep moisture away, Soft Lightweight Fabric with comfortable V-neck collar and a slimmer fit, delivers a sleek, more feminine silhouette and Added Comfort', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/51eg55uWmdL._AC_UX679_t.png', 'rating': {'rate': 4.5, 'count': 146}}, {'id': 20, 'title': 'DANVOUY Womens T Shirt Casual Cotton Short', 'price': 12.99, 'description': '95%Cotton,5%Spandex, Features: Casual, Short Sleeve, Letter Print,V-Neck,Fashion Tees, The fabric is soft and has some stretch., Occasion: Casual/Office/Beach/School/Home/Street. Season: Spring,Summer,Autumn,Winter.', 'category': "women's clothing", 'image': 'https://fakestoreapi.com/img/61pHAEJ4NML._AC_UX679_t.png', 'rating': {'rate': 3.6, 'count': 145}}]</msg>
 <arg>${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:26.314104" elapsed="0.001998"/>
+<status status="PASS" start="2026-02-02T09:02:12.628220" elapsed="0.001929"/>
 </kw>
 <doc>CP4 Obtener todos los productos correctamente</doc>
-<status status="PASS" start="2026-01-31T10:42:25.977914" elapsed="0.338746"/>
+<status status="PASS" start="2026-02-02T09:02:12.314470" elapsed="0.316075"/>
 </test>
-<test id="s1-s2-t2" name="Get Product With Nonexistent Numeric Id" line="16">
+<test id="s1-s2-t2" name="Get Product With Nonexistent Numeric Id" line="17">
 <kw name="Validate Invalid Product Id" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:26.322171" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:12.632882" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:26.321788" elapsed="0.000736"/>
+<status status="PASS" start="2026-02-02T09:02:12.632704" elapsed="0.000344"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:26.321071" elapsed="0.001661"/>
+<status status="PASS" start="2026-02-02T09:02:12.632394" elapsed="0.000754"/>
 </kw>
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:26.648186" level="INFO">GET Request : url=https://fakestoreapi.com/products/99999999999999999 
+<msg time="2026-02-02T09:02:12.952518" level="INFO">GET Request : url=https://fakestoreapi.com/products/99999999999999999 
  path_url=/products/99999999999999999 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:26.648412" level="INFO">GET Response : url=https://fakestoreapi.com/products/99999999999999999 
+<msg time="2026-02-02T09:02:12.952659" level="INFO">GET Response : url=https://fakestoreapi.com/products/99999999999999999 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:26 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=kWRE50UmCAyi%2FO9IcVQHKORObHq3vMVqwxvn9Ty4B0ESG0J30EcIDDRomkIwFs4leiRMrw3YC9y0GWZfXTQxZ7HVYz8e%2BfKRDy93oNqmyMg%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a51a6cb2a742c-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:12 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'x-powered-by': 'Express', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=E2bbilYIX8tA9nyw415xPwFZXlvrup3cHlOZJGUf%2BPCMKcg2pYOIFX4a%2FhdI%2FDdNeL3qzFW74WWhax4J7pl31L5kyY8UKol6LRkT7SUWMfo%3D"}]}', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a3995ed2967b1-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:26.648569" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:12.952746" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:26.649202" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:12.953357" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/${invalid_id}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:26.323031" elapsed="0.326262"/>
+<status status="PASS" start="2026-02-02T09:02:12.633293" elapsed="0.320188"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 200">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:26.651154" level="INFO">ATENCIÓN EXISTE UN BUG: API responde 200 para ID inválido -&gt; 99999999999999999</msg>
+<msg time="2026-02-02T09:02:12.954904" level="INFO">ATENCIÓN EXISTE UN BUG: API responde 200 para ID inválido -&gt; 99999999999999999</msg>
 <arg>ATENCIÓN EXISTE UN BUG: API responde 200 para ID inválido -&gt; ${invalid_id}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:26.650812" elapsed="0.000466"/>
+<status status="PASS" start="2026-02-02T09:02:12.954692" elapsed="0.000285"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:26.649646" elapsed="0.001754"/>
+<status status="PASS" start="2026-02-02T09:02:12.953864" elapsed="0.001183"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400">
 <kw name="Log" owner="BuiltIn">
 <arg>OK: API rechaza correctamente la obtencion de productos inválidos</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:26.651810" elapsed="0.000071"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.955257" elapsed="0.000040"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:26.651527" elapsed="0.000460"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.955103" elapsed="0.000253"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en GET: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:26.652287" elapsed="0.000067"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.955524" elapsed="0.000037"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:26.652075" elapsed="0.000381"/>
+<status status="NOT RUN" start="2026-02-02T09:02:12.955405" elapsed="0.000213"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:26.649578" elapsed="0.003007"/>
+<status status="PASS" start="2026-02-02T09:02:12.953803" elapsed="0.001860"/>
 </if>
 <arg>${ID_INEXISTENTE}</arg>
 <doc>Esta keyword sirve para validar el metodo get cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:26.319435" elapsed="0.333284"/>
+<status status="PASS" start="2026-02-02T09:02:12.632005" elapsed="0.323730"/>
 </kw>
 <doc>CP5 Obtener producto con ID numérico inexistente</doc>
-<status status="PASS" start="2026-01-31T10:42:26.318078" elapsed="0.335237"/>
+<status status="PASS" start="2026-02-02T09:02:12.631231" elapsed="0.324837"/>
 </test>
-<test id="s1-s2-t3" name="Get Product With Non Numeric Id" line="20">
+<test id="s1-s2-t3" name="Get Product With Non Numeric Id" line="21">
 <kw name="Validate Invalid Product Id" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:26.657562" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:12.958890" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:26.657199" elapsed="0.000693"/>
+<status status="PASS" start="2026-02-02T09:02:12.958643" elapsed="0.000456"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:26.656717" elapsed="0.001460"/>
+<status status="PASS" start="2026-02-02T09:02:12.958343" elapsed="0.000883"/>
 </kw>
 <kw name="GET On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:27.013503" level="INFO">GET Request : url=https://fakestoreapi.com/products/XYZ#* 
+<msg time="2026-02-02T09:02:13.518155" level="INFO">GET Request : url=https://fakestoreapi.com/products/XYZ#* 
  path_url=/products/XYZ 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:27.013598" level="INFO">GET Response : url=https://fakestoreapi.com/products/XYZ#* 
+<msg time="2026-02-02T09:02:13.518338" level="INFO">GET Response : url=https://fakestoreapi.com/products/XYZ#* 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:26 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=lRWCR%2FQgmy2iOsq%2Fki%2BgLyrXPNSLkqqzT8L%2BIwQ3QZ0mTZl7vVK9L1wiryF0B72B8eUIC%2FWjxMUrZuQfcHvY2RfTca08m73Wx5nfNYh6Nl4%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a51a91f2a6da1-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:13 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=y8aAGHef8vvjGZIqiPoiHprj4KE%2FsSdDMRVeOlrlCeqGjzYC95t%2FWsWnUpoOliVWLH%2F7X6KDiharMYLxKygB8TrmsNdPGiUl7mgydLz6AZM%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a3997fa127455-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body=None 
  </msg>
-<msg time="2026-01-31T10:42:27.013673" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:13.518480" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:27.014185" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:13.519182" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/${invalid_id}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a GET request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:26.658758" elapsed="0.355524"/>
+<status status="PASS" start="2026-02-02T09:02:12.959402" elapsed="0.559877"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 200">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.015687" level="INFO">ATENCIÓN EXISTE UN BUG: API responde 200 para ID inválido -&gt; XYZ#*</msg>
+<msg time="2026-02-02T09:02:13.521132" level="INFO">ATENCIÓN EXISTE UN BUG: API responde 200 para ID inválido -&gt; XYZ#*</msg>
 <arg>ATENCIÓN EXISTE UN BUG: API responde 200 para ID inválido -&gt; ${invalid_id}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.015470" elapsed="0.000283"/>
+<status status="PASS" start="2026-02-02T09:02:13.520769" elapsed="0.000487"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:27.014622" elapsed="0.001281"/>
+<status status="PASS" start="2026-02-02T09:02:13.519619" elapsed="0.001887"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400">
 <kw name="Log" owner="BuiltIn">
 <arg>OK: API rechaza correctamente la obtencion de productos inválidos</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:27.016122" elapsed="0.000035"/>
+<status status="NOT RUN" start="2026-02-02T09:02:13.521855" elapsed="0.000050"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:27.015965" elapsed="0.000243"/>
+<status status="NOT RUN" start="2026-02-02T09:02:13.521628" elapsed="0.000351"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en GET: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:27.016349" elapsed="0.000030"/>
+<status status="NOT RUN" start="2026-02-02T09:02:13.522168" elapsed="0.000037"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:27.016249" elapsed="0.000177"/>
+<status status="NOT RUN" start="2026-02-02T09:02:13.522039" elapsed="0.000225"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:27.014558" elapsed="0.001905"/>
+<status status="PASS" start="2026-02-02T09:02:13.519558" elapsed="0.002755"/>
 </if>
 <arg>${ID_NO_NUMERICO}</arg>
 <doc>Esta keyword sirve para validar el metodo get cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:26.655963" elapsed="0.360574"/>
+<status status="PASS" start="2026-02-02T09:02:12.957851" elapsed="0.564553"/>
 </kw>
 <doc>CP6 Obtener producto con ID con caracteres no numéricos</doc>
-<status status="PASS" start="2026-01-31T10:42:26.654639" elapsed="0.362232"/>
+<status status="PASS" start="2026-02-02T09:02:12.956998" elapsed="0.565941"/>
 </test>
 <doc>Pruebas de API con Robot Framework - Reto - David Santiago Vallejo Gaitan</doc>
-<status status="PASS" start="2026-01-31T10:42:25.962354" elapsed="1.055159"/>
+<status status="PASS" start="2026-02-02T09:02:12.305140" elapsed="1.218670"/>
 </suite>
 <suite id="s1-s3" name="Post Products" source="C:\Users\PCSTT\Documents\AutomatizacionReto\Test_Case_Back\post_products.robot">
 <test id="s1-s3-t1" name="Create Product Successfully" line="9">
-<kw name="Create Session To FakeStore" owner="keywords">
+<kw name="Given Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:27.036158" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:13.533755" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:27.035772" elapsed="0.000744"/>
+<status status="PASS" start="2026-02-02T09:02:13.533581" elapsed="0.000344"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:27.035145" elapsed="0.001593"/>
+<status status="PASS" start="2026-02-02T09:02:13.533274" elapsed="0.000750"/>
 </kw>
 <kw name="Read JSON File" owner="keywords">
 <kw name="Get File" owner="OperatingSystem">
-<msg time="2026-01-31T10:42:27.037862" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_valid.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_valid.json&lt;/a&gt;'.</msg>
-<msg time="2026-01-31T10:42:27.038279" level="INFO">${json} = {
+<msg time="2026-02-02T09:02:13.534917" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_valid.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_valid.json&lt;/a&gt;'.</msg>
+<msg time="2026-02-02T09:02:13.536014" level="INFO">${json} = {
   "id": 1,
   "title": "Producto correcto",
   "price": 0.1,
@@ -423,84 +423,84 @@
 <var>${json}</var>
 <arg>${file_path}</arg>
 <doc>Returns the contents of a specified file.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.037701" elapsed="0.000619"/>
+<status status="PASS" start="2026-02-02T09:02:13.534756" elapsed="0.001308"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.038804" level="INFO">${data} = {'id': 1, 'title': 'Producto correcto', 'price': 0.1, 'description': 'producto descripcion correcta', 'category': 'categoria', 'image': 'http://example.com'}</msg>
+<msg time="2026-02-02T09:02:13.536604" level="INFO">${data} = {'id': 1, 'title': 'Producto correcto', 'price': 0.1, 'description': 'producto descripcion correcta', 'category': 'categoria', 'image': 'http://example.com'}</msg>
 <var>${data}</var>
 <arg>json.loads('''${json}''')</arg>
 <arg>json</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.038484" elapsed="0.000354"/>
+<status status="PASS" start="2026-02-02T09:02:13.536252" elapsed="0.000392"/>
 </kw>
 <kw name="Return From Keyword" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.039062" level="INFO">Returning from the enclosing user keyword.</msg>
+<msg time="2026-02-02T09:02:13.536923" level="INFO">Returning from the enclosing user keyword.</msg>
 <arg>${data}</arg>
 <doc>Returns from the enclosing user keyword.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.038981" elapsed="0.000159"/>
+<status status="PASS" start="2026-02-02T09:02:13.536824" elapsed="0.000304"/>
 </kw>
-<msg time="2026-01-31T10:42:27.039293" level="INFO">${body} = {'id': 1, 'title': 'Producto correcto', 'price': 0.1, 'description': 'producto descripcion correcta', 'category': 'categoria', 'image': 'http://example.com'}</msg>
+<msg time="2026-02-02T09:02:13.537396" level="INFO">${body} = {'id': 1, 'title': 'Producto correcto', 'price': 0.1, 'description': 'producto descripcion correcta', 'category': 'categoria', 'image': 'http://example.com'}</msg>
 <var>${body}</var>
 <arg>data/product_valid.json</arg>
 <doc>Esta keyword carga el archivo json</doc>
-<status status="PASS" start="2026-01-31T10:42:27.037365" elapsed="0.001958"/>
+<status status="PASS" start="2026-02-02T09:02:13.534450" elapsed="0.002987"/>
 </kw>
 <kw name="POST On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:27.349988" level="INFO">POST Request : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:14.116378" level="INFO">POST Request : url=https://fakestoreapi.com/products 
  path_url=/products 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '157', 'Content-Type': 'application/json'} 
  body=b'{"id": 1, "title": "Producto correcto", "price": 0.1, "description": "producto descripcion correcta", "category": "categoria", "image": "http://example.com"}' 
  </msg>
-<msg time="2026-01-31T10:42:27.350192" level="INFO">POST Response : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:14.116492" level="INFO">POST Response : url=https://fakestoreapi.com/products 
  status=201, reason=Created 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:27 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '147', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"93-7KDUpZlwAzqhAYZQpFKVVV5Om3c"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=o0v0v%2BRuWcGtp27VSknPMyy7iKhBfFQHQdTwaSpbhBjDF1V6Nmk5M8%2Fpz9%2BJ3YydaXF0IFfGJSG1EkJxRz9EaSWCuawJvdH90n%2Bt78bLOEk%3D"}]}', 'Server': 'cloudflare', 'CF-RAY': '9c6a51ab285cdfa0-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:14 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '147', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"93-7KDUpZlwAzqhAYZQpFKVVV5Om3c"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=v6a1JopPKNHe2L1Yr7fOA28ZV9tFCm61wnL9z2ruCDZbaxjWaqczKeU5T1aGu6zsyceMTDnm%2BvOEV3HK8a72aXsu9Qcv9IBViuP%2BEtjekVY%3D"}]}', 'Server': 'cloudflare', 'CF-RAY': '9c7a399bbc219fe7-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"id":21,"title":"Producto correcto","price":0.1,"description":"producto descripcion correcta","image":"http://example.com","category":"categoria"} 
  </msg>
-<msg time="2026-01-31T10:42:27.350399" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:14.116604" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:27.351216" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<msg time="2026-02-02T09:02:14.117000" level="INFO">${response} = &lt;Response [201]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products</arg>
 <arg>json=${body}</arg>
 <doc>Sends a POST request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.039601" elapsed="0.311741"/>
+<status status="PASS" start="2026-02-02T09:02:13.537827" elapsed="0.579223"/>
 </kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.353242" level="INFO">Argument types are:
+<kw name="Then Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-02T09:02:14.118035" level="INFO">Argument types are:
 &lt;class 'int'&gt;
 &lt;class 'str'&gt;</msg>
 <arg>${response.status_code}</arg>
 <arg>201</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.352065" elapsed="0.001335"/>
+<status status="PASS" start="2026-02-02T09:02:14.117423" elapsed="0.000697"/>
 </kw>
-<kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.355197" level="INFO">{'id': 21, 'title': 'Producto correcto', 'price': 0.1, 'description': 'producto descripcion correcta', 'image': 'http://example.com', 'category': 'categoria'}</msg>
+<kw name="And Log" owner="BuiltIn">
+<msg time="2026-02-02T09:02:14.119076" level="INFO">{'id': 21, 'title': 'Producto correcto', 'price': 0.1, 'description': 'producto descripcion correcta', 'image': 'http://example.com', 'category': 'categoria'}</msg>
 <arg>${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.354017" elapsed="0.001316"/>
+<status status="PASS" start="2026-02-02T09:02:14.118494" elapsed="0.000653"/>
 </kw>
 <doc>CP7 Crear un producto correctamente</doc>
-<status status="PASS" start="2026-01-31T10:42:27.033778" elapsed="0.322114"/>
+<status status="PASS" start="2026-02-02T09:02:13.532099" elapsed="0.587315"/>
 </test>
-<test id="s1-s3-t2" name="Create Product With Extra Field" line="17">
+<test id="s1-s3-t2" name="Create Product With Extra Field" line="18">
 <kw name="Validate Invalid Product Creation" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:27.360133" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:14.122544" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:27.359719" elapsed="0.000756"/>
+<status status="PASS" start="2026-02-02T09:02:14.122311" elapsed="0.000619"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:27.359218" elapsed="0.001804"/>
+<status status="PASS" start="2026-02-02T09:02:14.121911" elapsed="0.001362"/>
 </kw>
 <kw name="Read JSON File" owner="keywords">
 <kw name="Get File" owner="OperatingSystem">
-<msg time="2026-01-31T10:42:27.362526" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_extra_field.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_extra_field.json&lt;/a&gt;'.</msg>
-<msg time="2026-01-31T10:42:27.363478" level="INFO">${json} = {
+<msg time="2026-02-02T09:02:14.124361" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_extra_field.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_extra_field.json&lt;/a&gt;'.</msg>
+<msg time="2026-02-02T09:02:14.125590" level="INFO">${json} = {
   "id": 1,
   "title": "Producto Test",
   "price": 20,
@@ -511,113 +511,113 @@
 <var>${json}</var>
 <arg>${file_path}</arg>
 <doc>Returns the contents of a specified file.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.362172" elapsed="0.001402"/>
+<status status="PASS" start="2026-02-02T09:02:14.124104" elapsed="0.001550"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.364693" level="INFO">${data} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 'Producto con campo extra', 'image': 'https://i.pravatar.cc', 'category': 'electronics', 'unexpectedField': 'no debería existir'}</msg>
+<msg time="2026-02-02T09:02:14.126227" level="INFO">${data} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 'Producto con campo extra', 'image': 'https://i.pravatar.cc', 'category': 'electronics', 'unexpectedField': 'no debería existir'}</msg>
 <var>${data}</var>
 <arg>json.loads('''${json}''')</arg>
 <arg>json</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.364004" elapsed="0.000813"/>
+<status status="PASS" start="2026-02-02T09:02:14.125857" elapsed="0.000411"/>
 </kw>
 <kw name="Return From Keyword" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.365352" level="INFO">Returning from the enclosing user keyword.</msg>
+<msg time="2026-02-02T09:02:14.126564" level="INFO">Returning from the enclosing user keyword.</msg>
 <arg>${data}</arg>
 <doc>Returns from the enclosing user keyword.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.365163" elapsed="0.000341"/>
+<status status="PASS" start="2026-02-02T09:02:14.126452" elapsed="0.000199"/>
 </kw>
-<msg time="2026-01-31T10:42:27.365914" level="INFO">${body} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 'Producto con campo extra', 'image': 'https://i.pravatar.cc', 'category': 'electronics', 'unexpectedField': 'no debería existir'}</msg>
+<msg time="2026-02-02T09:02:14.126845" level="INFO">${body} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 'Producto con campo extra', 'image': 'https://i.pravatar.cc', 'category': 'electronics', 'unexpectedField': 'no debería existir'}</msg>
 <var>${body}</var>
 <arg>${json_file}</arg>
 <doc>Esta keyword carga el archivo json</doc>
-<status status="PASS" start="2026-01-31T10:42:27.361430" elapsed="0.004561"/>
+<status status="PASS" start="2026-02-02T09:02:14.123566" elapsed="0.003316"/>
 </kw>
 <kw name="POST On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:27.703601" level="INFO">POST Request : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:14.435400" level="INFO">POST Request : url=https://fakestoreapi.com/products 
  path_url=/products 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '198', 'Content-Type': 'application/json'} 
  body=b'{"id": 1, "title": "Producto Test", "price": 20, "description": "Producto con campo extra", "image": "https://i.pravatar.cc", "category": "electronics", "unexpectedField": "no deber\\u00eda existir"}' 
  </msg>
-<msg time="2026-01-31T10:42:27.703818" level="INFO">POST Response : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:14.435541" level="INFO">POST Response : url=https://fakestoreapi.com/products 
  status=201, reason=Created 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:27 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '142', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"8e-MurR9HtmDLLtgfjKV4N55r/M0BY"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LvBuvVhAvHGW9%2BpGbKP7DFo39B8SRQr%2FZWNbL76NdJAZLERNk1RpOgmLAiErrZoI9mJAdTi9PHO10%2FN%2BG53aK9bFCMXDnCg5mLWBZ919QMM%3D"}]}', 'Server': 'cloudflare', 'CF-RAY': '9c6a51ad5a923370-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:14 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '142', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"8e-MurR9HtmDLLtgfjKV4N55r/M0BY"', 'x-powered-by': 'Express', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=KWoHafzUwauSrSriwuE4TphaPXYBYi45Zn3Pd6oA8mxuJgF9TlZX3Mag%2FUVeespGTfKvA6lKLGw5uxv6VvX9KixlTgE8X0WHcvIElSfO3FA%3D"}]}', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare', 'CF-RAY': '9c7a399f3f44b356-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"id":21,"title":"Producto Test","price":20,"description":"Producto con campo extra","image":"https://i.pravatar.cc","category":"electronics"} 
  </msg>
-<msg time="2026-01-31T10:42:27.704002" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:14.435629" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:27.704593" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<msg time="2026-02-02T09:02:14.436153" level="INFO">${response} = &lt;Response [201]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products</arg>
 <arg>json=${body}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a POST request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.366270" elapsed="0.338415"/>
+<status status="PASS" start="2026-02-02T09:02:14.127045" elapsed="0.309172"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 201">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.706424" level="INFO">ATENCIÓN EXISTE UN BUG: API crea producto con datos inválidos</msg>
+<msg time="2026-02-02T09:02:14.437261" level="INFO">ATENCIÓN EXISTE UN BUG: API crea producto con datos inválidos</msg>
 <arg>ATENCIÓN EXISTE UN BUG: API crea producto con datos inválidos</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.706158" elapsed="0.000388"/>
+<status status="PASS" start="2026-02-02T09:02:14.437097" elapsed="0.000237"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.707793" level="INFO">Response body: {'id': 21, 'title': 'Producto Test', 'price': 20, 'description': 'Producto con campo extra', 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
+<msg time="2026-02-02T09:02:14.438051" level="INFO">Response body: {'id': 21, 'title': 'Producto Test', 'price': 20, 'description': 'Producto con campo extra', 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.706810" elapsed="0.001098"/>
+<status status="PASS" start="2026-02-02T09:02:14.437487" elapsed="0.000629"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:27.705003" elapsed="0.003096"/>
+<status status="PASS" start="2026-02-02T09:02:14.436419" elapsed="0.001764"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400">
 <kw name="Log" owner="BuiltIn">
 <arg>OK: API rechaza correctamente la creacion inválida</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:27.708447" elapsed="0.000067"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.438390" elapsed="0.000043"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:27.708744" elapsed="0.000063"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.438565" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:27.708206" elapsed="0.000698"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.438243" elapsed="0.000414"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en POST: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:27.709200" elapsed="0.000063"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.438827" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:27.708994" elapsed="0.000367"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.438708" elapsed="0.000211"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:27.704937" elapsed="0.004508"/>
+<status status="PASS" start="2026-02-02T09:02:14.436382" elapsed="0.002583"/>
 </if>
 <arg>data/product_extra_field.json</arg>
 <doc>Esta keyword sirve para validar el metodo post cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:27.358483" elapsed="0.351125"/>
+<status status="PASS" start="2026-02-02T09:02:14.121234" elapsed="0.317868"/>
 </kw>
 <doc>CP8 Crear producto con campo adicional no esperado</doc>
-<status status="PASS" start="2026-01-31T10:42:27.356984" elapsed="0.353193"/>
+<status status="PASS" start="2026-02-02T09:02:14.120248" elapsed="0.319242"/>
 </test>
-<test id="s1-s3-t3" name="Create Product With Wrong Data Type" line="21">
+<test id="s1-s3-t3" name="Create Product With Wrong Data Type" line="22">
 <kw name="Validate Invalid Product Creation" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:27.714614" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:14.442098" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:27.714168" elapsed="0.000804"/>
+<status status="PASS" start="2026-02-02T09:02:14.441903" elapsed="0.000384"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:27.713410" elapsed="0.001771"/>
+<status status="PASS" start="2026-02-02T09:02:14.441599" elapsed="0.000792"/>
 </kw>
 <kw name="Read JSON File" owner="keywords">
 <kw name="Get File" owner="OperatingSystem">
-<msg time="2026-01-31T10:42:27.716655" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_wrong_type.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_wrong_type.json&lt;/a&gt;'.</msg>
-<msg time="2026-01-31T10:42:27.717740" level="INFO">${json} = {
+<msg time="2026-02-02T09:02:14.442967" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_wrong_type.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\product_wrong_type.json&lt;/a&gt;'.</msg>
+<msg time="2026-02-02T09:02:14.443993" level="INFO">${json} = {
   "id": 1,
   "title": "Producto Test",
   "price": 20,
@@ -628,116 +628,116 @@
 <var>${json}</var>
 <arg>${file_path}</arg>
 <doc>Returns the contents of a specified file.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.716311" elapsed="0.001526"/>
+<status status="PASS" start="2026-02-02T09:02:14.442810" elapsed="0.001230"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.718848" level="INFO">${data} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 12345, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
+<msg time="2026-02-02T09:02:14.444510" level="INFO">${data} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 12345, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
 <var>${data}</var>
 <arg>json.loads('''${json}''')</arg>
 <arg>json</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.718193" elapsed="0.000740"/>
+<status status="PASS" start="2026-02-02T09:02:14.444213" elapsed="0.000329"/>
 </kw>
 <kw name="Return From Keyword" owner="BuiltIn">
-<msg time="2026-01-31T10:42:27.719486" level="INFO">Returning from the enclosing user keyword.</msg>
+<msg time="2026-02-02T09:02:14.444746" level="INFO">Returning from the enclosing user keyword.</msg>
 <arg>${data}</arg>
 <doc>Returns from the enclosing user keyword.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.719287" elapsed="0.000337"/>
+<status status="PASS" start="2026-02-02T09:02:14.444671" elapsed="0.000136"/>
 </kw>
-<msg time="2026-01-31T10:42:27.719973" level="INFO">${body} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 12345, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
+<msg time="2026-02-02T09:02:14.444969" level="INFO">${body} = {'id': 1, 'title': 'Producto Test', 'price': 20, 'description': 12345, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
 <var>${body}</var>
 <arg>${json_file}</arg>
 <doc>Esta keyword carga el archivo json</doc>
-<status status="PASS" start="2026-01-31T10:42:27.715576" elapsed="0.004469"/>
+<status status="PASS" start="2026-02-02T09:02:14.442534" elapsed="0.002465"/>
 </kw>
 <kw name="POST On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:28.040276" level="INFO">POST Request : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:14.766211" level="INFO">POST Request : url=https://fakestoreapi.com/products 
  path_url=/products 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '131', 'Content-Type': 'application/json'} 
  body=b'{"id": 1, "title": "Producto Test", "price": 20, "description": 12345, "image": "https://i.pravatar.cc", "category": "electronics"}' 
  </msg>
-<msg time="2026-01-31T10:42:28.040474" level="INFO">POST Response : url=https://fakestoreapi.com/products 
+<msg time="2026-02-02T09:02:14.766338" level="INFO">POST Response : url=https://fakestoreapi.com/products 
  status=201, reason=Created 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:27 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '121', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"79-7uKCNlkPKqNYdqne/mQ/CGgqedo"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=18t9vIcqSGT0bTk1zdmV0WKmUxy0BXZq7NM06Lm4%2FCJIdxDzOVmPZVH8FeCprvj%2BsHb7nc9nledeW9PZTdXzraQZDeStdEdlmHJjMUiEwco%3D"}]}', 'Server': 'cloudflare', 'CF-RAY': '9c6a51af8b6bdfa0-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:14 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Content-Length': '121', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"79-7uKCNlkPKqNYdqne/mQ/CGgqedo"', 'x-powered-by': 'Express', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Ygo1vyrVbq550YmrYn5cAICJidjrANTPiW%2FvIz%2FdvUvknIOrqQdkw4io0RitLBoBYPPpvWincSAX6s1OJ33cshj6GP%2BGdChEB2KP1aEjcPE%3D"}]}', 'cf-cache-status': 'DYNAMIC', 'Server': 'cloudflare', 'CF-RAY': '9c7a39a14ffc9cda-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"id":21,"title":"Producto Test","price":20,"description":12345,"image":"https://i.pravatar.cc","category":"electronics"} 
  </msg>
-<msg time="2026-01-31T10:42:28.040635" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:14.766434" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:28.041213" level="INFO">${response} = &lt;Response [201]&gt;</msg>
+<msg time="2026-02-02T09:02:14.766801" level="INFO">${response} = &lt;Response [201]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products</arg>
 <arg>json=${body}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a POST request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:27.720331" elapsed="0.320974"/>
+<status status="PASS" start="2026-02-02T09:02:14.445116" elapsed="0.321736"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 201">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.043319" level="INFO">ATENCIÓN EXISTE UN BUG: API crea producto con datos inválidos</msg>
+<msg time="2026-02-02T09:02:14.767895" level="INFO">ATENCIÓN EXISTE UN BUG: API crea producto con datos inválidos</msg>
 <arg>ATENCIÓN EXISTE UN BUG: API crea producto con datos inválidos</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.042992" elapsed="0.000461"/>
+<status status="PASS" start="2026-02-02T09:02:14.767730" elapsed="0.000252"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.045039" level="INFO">Response body: {'id': 21, 'title': 'Producto Test', 'price': 20, 'description': 12345, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
+<msg time="2026-02-02T09:02:14.768719" level="INFO">Response body: {'id': 21, 'title': 'Producto Test', 'price': 20, 'description': 12345, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.043766" elapsed="0.001422"/>
+<status status="PASS" start="2026-02-02T09:02:14.768139" elapsed="0.000645"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:28.041608" elapsed="0.003726"/>
+<status status="PASS" start="2026-02-02T09:02:14.767031" elapsed="0.001821"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400">
 <kw name="Log" owner="BuiltIn">
 <arg>OK: API rechaza correctamente la creacion inválida</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:28.045745" elapsed="0.000073"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.769047" elapsed="0.000085"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:28.046106" elapsed="0.000073"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.769275" elapsed="0.000037"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:28.045445" elapsed="0.000838"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.768909" elapsed="0.000460"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en POST: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:28.046592" elapsed="0.000066"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.769536" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:28.046376" elapsed="0.000383"/>
+<status status="NOT RUN" start="2026-02-02T09:02:14.769419" elapsed="0.000209"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:28.041549" elapsed="0.005294"/>
+<status status="PASS" start="2026-02-02T09:02:14.766996" elapsed="0.002678"/>
 </if>
 <arg>data/product_wrong_type.json</arg>
 <doc>Esta keyword sirve para validar el metodo post cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:27.712564" elapsed="0.334469"/>
+<status status="PASS" start="2026-02-02T09:02:14.441244" elapsed="0.328505"/>
 </kw>
 <doc>CP9 Crear producto con tipo de dato incorrecto</doc>
-<status status="PASS" start="2026-01-31T10:42:27.711249" elapsed="0.336340"/>
+<status status="PASS" start="2026-02-02T09:02:14.440396" elapsed="0.329637"/>
 </test>
 <doc>Pruebas de API con Robot Framework - Reto - David Santiago Vallejo Gaitan</doc>
-<status status="PASS" start="2026-01-31T10:42:27.019594" elapsed="1.029656"/>
+<status status="PASS" start="2026-02-02T09:02:13.525193" elapsed="1.245505"/>
 </suite>
 <suite id="s1-s4" name="Put Products" source="C:\Users\PCSTT\Documents\AutomatizacionReto\Test_Case_Back\put_products.robot">
 <test id="s1-s4-t1" name="Update Existing Product" line="9">
-<kw name="Create Session To FakeStore" owner="keywords">
+<kw name="Given Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:28.069807" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:14.783094" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:28.069476" elapsed="0.000661"/>
+<status status="PASS" start="2026-02-02T09:02:14.782773" elapsed="0.000581"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:28.068864" elapsed="0.001499"/>
+<status status="PASS" start="2026-02-02T09:02:14.780181" elapsed="0.003337"/>
 </kw>
 <kw name="Read JSON File" owner="keywords">
 <kw name="Get File" owner="OperatingSystem">
-<msg time="2026-01-31T10:42:28.071962" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json&lt;/a&gt;'.</msg>
-<msg time="2026-01-31T10:42:28.072808" level="INFO">${json} = {
+<msg time="2026-02-02T09:02:14.785574" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json&lt;/a&gt;'.</msg>
+<msg time="2026-02-02T09:02:14.786938" level="INFO">${json} = {
 "id": 0,
 "title": "arroz",
 "price": 0.1,
@@ -748,84 +748,84 @@
 <var>${json}</var>
 <arg>${file_path}</arg>
 <doc>Returns the contents of a specified file.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.071593" elapsed="0.001309"/>
+<status status="PASS" start="2026-02-02T09:02:14.785353" elapsed="0.001643"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.074561" level="INFO">${data} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
+<msg time="2026-02-02T09:02:14.787706" level="INFO">${data} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
 <var>${data}</var>
 <arg>json.loads('''${json}''')</arg>
 <arg>json</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.073808" elapsed="0.000843"/>
+<status status="PASS" start="2026-02-02T09:02:14.787334" elapsed="0.000413"/>
 </kw>
 <kw name="Return From Keyword" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.075222" level="INFO">Returning from the enclosing user keyword.</msg>
+<msg time="2026-02-02T09:02:14.788171" level="INFO">Returning from the enclosing user keyword.</msg>
 <arg>${data}</arg>
 <doc>Returns from the enclosing user keyword.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.075025" elapsed="0.000336"/>
+<status status="PASS" start="2026-02-02T09:02:14.788007" elapsed="0.000252"/>
 </kw>
-<msg time="2026-01-31T10:42:28.076988" level="INFO">${body} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
+<msg time="2026-02-02T09:02:14.789217" level="INFO">${body} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
 <var>${body}</var>
 <arg>data/productput_valid.json</arg>
 <doc>Esta keyword carga el archivo json</doc>
-<status status="PASS" start="2026-01-31T10:42:28.070977" elapsed="0.006112"/>
+<status status="PASS" start="2026-02-02T09:02:14.784037" elapsed="0.005242"/>
 </kw>
 <kw name="PUT On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:28.403005" level="INFO">PUT Request : url=https://fakestoreapi.com/products/1 
+<msg time="2026-02-02T09:02:15.100316" level="INFO">PUT Request : url=https://fakestoreapi.com/products/1 
  path_url=/products/1 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '127', 'Content-Type': 'application/json'} 
  body=b'{"id": 0, "title": "arroz", "price": 0.1, "description": "libra de arroz", "category": "cereal", "image": "http://example.com"}' 
  </msg>
-<msg time="2026-01-31T10:42:28.403200" level="INFO">PUT Response : url=https://fakestoreapi.com/products/1 
+<msg time="2026-02-02T09:02:15.100513" level="INFO">PUT Response : url=https://fakestoreapi.com/products/1 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:28 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"74-Er5dloJtVzDpil0VpdF8N+KvGbw"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Oh2ESpj01NZpUp9PfWhagQt4aU6fbLXRr62KA52iFqe5Aum1KdOmg17Hqqlh1pfSXKDTqxc%2FIhwS0cuxZ1hq7k2tfzVXH6a65%2FnSW8LLjfc%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a51b1cd0a7485-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:15 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"74-Er5dloJtVzDpil0VpdF8N+KvGbw"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Ay42o%2FM1piLM0MIqyAxkjScOERFmPAo7LwL0ZNFhCgQS0BxmJbrpFR4HB3HFLuCOBHRLJwViWoPTYjjMmBAFF8REufNFSwC86eaI9P6i5VA%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a39a37c781f66-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"id":1,"title":"arroz","price":0.1,"description":"libra de arroz","image":"http://example.com","category":"cereal"} 
  </msg>
-<msg time="2026-01-31T10:42:28.403370" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:15.100674" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:28.404021" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:15.101130" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/1</arg>
 <arg>json=${body}</arg>
 <doc>Sends a PUT request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.077734" elapsed="0.326380"/>
+<status status="PASS" start="2026-02-02T09:02:14.789698" elapsed="0.311481"/>
 </kw>
-<kw name="Should Be Equal As Integers" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.405878" level="INFO">Argument types are:
+<kw name="Then Should Be Equal As Integers" owner="BuiltIn">
+<msg time="2026-02-02T09:02:15.102243" level="INFO">Argument types are:
 &lt;class 'int'&gt;
 &lt;class 'str'&gt;</msg>
 <arg>${response.status_code}</arg>
 <arg>200</arg>
 <doc>Fails if objects are unequal after converting them to integers.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.404799" elapsed="0.001227"/>
+<status status="PASS" start="2026-02-02T09:02:15.101624" elapsed="0.000704"/>
 </kw>
-<kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.407568" level="INFO">{'id': 1, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'image': 'http://example.com', 'category': 'cereal'}</msg>
+<kw name="And Log" owner="BuiltIn">
+<msg time="2026-02-02T09:02:15.103309" level="INFO">{'id': 1, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'image': 'http://example.com', 'category': 'cereal'}</msg>
 <arg>${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.406586" elapsed="0.001102"/>
+<status status="PASS" start="2026-02-02T09:02:15.102729" elapsed="0.000652"/>
 </kw>
 <doc>CP10 Actualizar un producto correctamente</doc>
-<status status="PASS" start="2026-01-31T10:42:28.067107" elapsed="0.341061"/>
+<status status="PASS" start="2026-02-02T09:02:14.779576" elapsed="0.324156"/>
 </test>
-<test id="s1-s4-t2" name="Update Product With Nonexistent Id" line="17">
+<test id="s1-s4-t2" name="Update Product With Nonexistent Id" line="18">
 <kw name="Validate Invalid Product Update" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:28.412311" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:15.106332" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:28.411970" elapsed="0.000667"/>
+<status status="PASS" start="2026-02-02T09:02:15.106133" elapsed="0.000382"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:28.411494" elapsed="0.001333"/>
+<status status="PASS" start="2026-02-02T09:02:15.105879" elapsed="0.000738"/>
 </kw>
 <kw name="Read JSON File" owner="keywords">
 <kw name="Get File" owner="OperatingSystem">
-<msg time="2026-01-31T10:42:28.415407" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json&lt;/a&gt;'.</msg>
-<msg time="2026-01-31T10:42:28.416328" level="INFO">${json} = {
+<msg time="2026-02-02T09:02:15.107384" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_valid.json&lt;/a&gt;'.</msg>
+<msg time="2026-02-02T09:02:15.108005" level="INFO">${json} = {
 "id": 0,
 "title": "arroz",
 "price": 0.1,
@@ -836,114 +836,114 @@
 <var>${json}</var>
 <arg>${file_path}</arg>
 <doc>Returns the contents of a specified file.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.414993" elapsed="0.001438"/>
+<status status="PASS" start="2026-02-02T09:02:15.107081" elapsed="0.000991"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.417475" level="INFO">${data} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
+<msg time="2026-02-02T09:02:15.108763" level="INFO">${data} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
 <var>${data}</var>
 <arg>json.loads('''${json}''')</arg>
 <arg>json</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.416791" elapsed="0.000767"/>
+<status status="PASS" start="2026-02-02T09:02:15.108317" elapsed="0.000497"/>
 </kw>
 <kw name="Return From Keyword" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.418112" level="INFO">Returning from the enclosing user keyword.</msg>
+<msg time="2026-02-02T09:02:15.109162" level="INFO">Returning from the enclosing user keyword.</msg>
 <arg>${data}</arg>
 <doc>Returns from the enclosing user keyword.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.417916" elapsed="0.000335"/>
+<status status="PASS" start="2026-02-02T09:02:15.109037" elapsed="0.000219"/>
 </kw>
-<msg time="2026-01-31T10:42:28.418611" level="INFO">${body} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
+<msg time="2026-02-02T09:02:15.109495" level="INFO">${body} = {'id': 0, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'category': 'cereal', 'image': 'http://example.com'}</msg>
 <var>${body}</var>
 <arg>${json_file}</arg>
 <doc>Esta keyword carga el archivo json</doc>
-<status status="PASS" start="2026-01-31T10:42:28.413938" elapsed="0.004748"/>
+<status status="PASS" start="2026-02-02T09:02:15.106791" elapsed="0.002752"/>
 </kw>
 <kw name="PUT On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:28.745608" level="INFO">PUT Request : url=https://fakestoreapi.com/products/99999999999999999 
+<msg time="2026-02-02T09:02:15.404311" level="INFO">PUT Request : url=https://fakestoreapi.com/products/99999999999999999 
  path_url=/products/99999999999999999 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '127', 'Content-Type': 'application/json'} 
  body=b'{"id": 0, "title": "arroz", "price": 0.1, "description": "libra de arroz", "category": "cereal", "image": "http://example.com"}' 
  </msg>
-<msg time="2026-01-31T10:42:28.745805" level="INFO">PUT Response : url=https://fakestoreapi.com/products/99999999999999999 
+<msg time="2026-02-02T09:02:15.404443" level="INFO">PUT Response : url=https://fakestoreapi.com/products/99999999999999999 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:28 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"85-l54h6wzgggZy46UTPUNdSCccVkc"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=qfcuPy6%2B6SDotT0z0IEIoGXJNDCbUKSkIu6lJv0bDHDLvlEou0k1YDxfcfYyqTjtltESPXGfnTFcnOZfYztC7vnHVUI3I5hqQzzU7Iv1TuI%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a51b3eb6560eb-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:15 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"85-l54h6wzgggZy46UTPUNdSCccVkc"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=0sJoD6v5HFe6JpakcKme2FEKaC7lMzMH%2Fl9o7EqK4x66H3hqVxl5KINtqJhV%2FNlAmz6Jsp3GtcEc%2BXNofcbq7HhoAUv7TaBvtRDmXQGHrkY%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a39a56c645c79-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"id":100000000000000000,"title":"arroz","price":0.1,"description":"libra de arroz","image":"http://example.com","category":"cereal"} 
  </msg>
-<msg time="2026-01-31T10:42:28.746077" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:15.404686" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:28.746655" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:15.405077" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/${product_id}</arg>
 <arg>json=${body}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a PUT request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.419171" elapsed="0.327575"/>
+<status status="PASS" start="2026-02-02T09:02:15.109744" elapsed="0.295376"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 200">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.748505" level="INFO">ATENCIÓN EXISTE UN BUG: API actualiza producto inválido</msg>
+<msg time="2026-02-02T09:02:15.406138" level="INFO">ATENCIÓN EXISTE UN BUG: API actualiza producto inválido</msg>
 <arg>ATENCIÓN EXISTE UN BUG: API actualiza producto inválido</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.748245" elapsed="0.000381"/>
+<status status="PASS" start="2026-02-02T09:02:15.405978" elapsed="0.000231"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.749869" level="INFO">Response body: {'id': 100000000000000000, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'image': 'http://example.com', 'category': 'cereal'}</msg>
+<msg time="2026-02-02T09:02:15.406911" level="INFO">Response body: {'id': 100000000000000000, 'title': 'arroz', 'price': 0.1, 'description': 'libra de arroz', 'image': 'http://example.com', 'category': 'cereal'}</msg>
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.748882" elapsed="0.001104"/>
+<status status="PASS" start="2026-02-02T09:02:15.406356" elapsed="0.000619"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:28.747052" elapsed="0.003048"/>
+<status status="PASS" start="2026-02-02T09:02:15.405299" elapsed="0.001740"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400 or ${response.status_code} == 404">
 <kw name="Log" owner="BuiltIn">
 <arg>OK: API rechaza correctamente la actualización inválida</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:28.750435" elapsed="0.000066"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.407230" elapsed="0.000038"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:28.750731" elapsed="0.000064"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.407413" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:28.750202" elapsed="0.000694"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.407095" elapsed="0.000412"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en PUT: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:28.751195" elapsed="0.000064"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.407679" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:28.750987" elapsed="0.000372"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.407560" elapsed="0.000213"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:28.746991" elapsed="0.004452"/>
+<status status="PASS" start="2026-02-02T09:02:15.405263" elapsed="0.002556"/>
 </if>
 <arg>${ID_INEXISTENTE}</arg>
 <arg>data/productput_valid.json</arg>
 <doc>Esta keyword sirve para validar el metodo put cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:28.410768" elapsed="0.340801"/>
+<status status="PASS" start="2026-02-02T09:02:15.105478" elapsed="0.302414"/>
 </kw>
 <doc>CP11 Actualizar producto con ID inexistente</doc>
-<status status="PASS" start="2026-01-31T10:42:28.409459" elapsed="0.342633"/>
+<status status="PASS" start="2026-02-02T09:02:15.104644" elapsed="0.303592"/>
 </test>
-<test id="s1-s4-t3" name="Update Product With Wrong Data Type" line="21">
+<test id="s1-s4-t3" name="Update Product With Wrong Data Type" line="22">
 <kw name="Validate Invalid Product Update" owner="keywords">
 <kw name="Create Session To FakeStore" owner="keywords">
 <kw name="Create Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:28.756391" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
+<msg time="2026-02-02T09:02:15.410653" level="INFO">Creating Session using : alias=fakestore, url=https://fakestoreapi.com, headers={},                     cookies={}, auth=None, timeout=None, proxies=None, verify=False,                     debug=0 </msg>
 <arg>fakestore</arg>
 <arg>${BASE_URL}</arg>
 <doc>Create Session: create a HTTP session to a server</doc>
-<status status="PASS" start="2026-01-31T10:42:28.756063" elapsed="0.000674"/>
+<status status="PASS" start="2026-02-02T09:02:15.410499" elapsed="0.000324"/>
 </kw>
 <doc>Esta keyword trae la base del endpoint</doc>
-<status status="PASS" start="2026-01-31T10:42:28.755560" elapsed="0.001379"/>
+<status status="PASS" start="2026-02-02T09:02:15.410271" elapsed="0.000639"/>
 </kw>
 <kw name="Read JSON File" owner="keywords">
 <kw name="Get File" owner="OperatingSystem">
-<msg time="2026-01-31T10:42:28.758400" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_wrong_type.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_wrong_type.json&lt;/a&gt;'.</msg>
-<msg time="2026-01-31T10:42:28.759295" level="INFO">${json} = {
+<msg time="2026-02-02T09:02:15.411482" level="INFO" html="true">Getting file '&lt;a href="file://C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_wrong_type.json"&gt;C:\Users\PCSTT\Documents\AutomatizacionReto\data\productput_wrong_type.json&lt;/a&gt;'.</msg>
+<msg time="2026-02-02T09:02:15.412471" level="INFO">${json} = {
   "title": "Producto PUT Test",
   "price": 30,
   "description": 999777,
@@ -953,101 +953,101 @@
 <var>${json}</var>
 <arg>${file_path}</arg>
 <doc>Returns the contents of a specified file.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.757985" elapsed="0.001409"/>
+<status status="PASS" start="2026-02-02T09:02:15.411351" elapsed="0.001167"/>
 </kw>
 <kw name="Evaluate" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.760440" level="INFO">${data} = {'title': 'Producto PUT Test', 'price': 30, 'description': 999777, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
+<msg time="2026-02-02T09:02:15.412974" level="INFO">${data} = {'title': 'Producto PUT Test', 'price': 30, 'description': 999777, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
 <var>${data}</var>
 <arg>json.loads('''${json}''')</arg>
 <arg>json</arg>
 <doc>Evaluates the given expression in Python and returns the result.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.759753" elapsed="0.000775"/>
+<status status="PASS" start="2026-02-02T09:02:15.412683" elapsed="0.000324"/>
 </kw>
 <kw name="Return From Keyword" owner="BuiltIn">
-<msg time="2026-01-31T10:42:28.761081" level="INFO">Returning from the enclosing user keyword.</msg>
+<msg time="2026-02-02T09:02:15.413210" level="INFO">Returning from the enclosing user keyword.</msg>
 <arg>${data}</arg>
 <doc>Returns from the enclosing user keyword.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.760879" elapsed="0.000345"/>
+<status status="PASS" start="2026-02-02T09:02:15.413135" elapsed="0.000144"/>
 </kw>
-<msg time="2026-01-31T10:42:28.761592" level="INFO">${body} = {'title': 'Producto PUT Test', 'price': 30, 'description': 999777, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
+<msg time="2026-02-02T09:02:15.413417" level="INFO">${body} = {'title': 'Producto PUT Test', 'price': 30, 'description': 999777, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
 <var>${body}</var>
 <arg>${json_file}</arg>
 <doc>Esta keyword carga el archivo json</doc>
-<status status="PASS" start="2026-01-31T10:42:28.757322" elapsed="0.004345"/>
+<status status="PASS" start="2026-02-02T09:02:15.411065" elapsed="0.002381"/>
 </kw>
 <kw name="PUT On Session" owner="RequestsLibrary">
-<msg time="2026-01-31T10:42:29.081712" level="INFO">PUT Request : url=https://fakestoreapi.com/products/1 
+<msg time="2026-02-02T09:02:15.739129" level="INFO">PUT Request : url=https://fakestoreapi.com/products/1 
  path_url=/products/1 
  headers={'User-Agent': 'python-requests/2.32.5', 'Accept-Encoding': 'gzip, deflate', 'Accept': '*/*', 'Connection': 'keep-alive', 'Content-Length': '127', 'Content-Type': 'application/json'} 
  body=b'{"title": "Producto PUT Test", "price": 30, "description": 999777, "image": "https://i.pravatar.cc", "category": "electronics"}' 
  </msg>
-<msg time="2026-01-31T10:42:29.081909" level="INFO">PUT Response : url=https://fakestoreapi.com/products/1 
+<msg time="2026-02-02T09:02:15.739244" level="INFO">PUT Response : url=https://fakestoreapi.com/products/1 
  status=200, reason=OK 
- headers={'Date': 'Sat, 31 Jan 2026 15:42:28 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"7d-S9ZTkhhkJa8Eya8n7JiWm6CrO80"', 'x-powered-by': 'Express', 'cf-cache-status': 'DYNAMIC', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=gYI7VqLGvqrohLpJoVluAchdQG9VhHoxPT90W8NXUn52ddDu6AR%2B4uv%2FVqpwYNtYUCZ2mVQvDFL0YJUA%2BRFcn8ybig7%2FpTzus7C3p3Bl1KQ%3D"}]}', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c6a51b60fb0d8af-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
+ headers={'Date': 'Mon, 02 Feb 2026 14:02:15 GMT', 'Content-Type': 'application/json; charset=utf-8', 'Transfer-Encoding': 'chunked', 'Connection': 'keep-alive', 'access-control-allow-origin': '*', 'etag': 'W/"7d-S9ZTkhhkJa8Eya8n7JiWm6CrO80"', 'x-powered-by': 'Express', 'Nel': '{"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}', 'Report-To': '{"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=zQhas1grB62iaTsPs7tWe4qSG6%2FGwxmkfeSr3Uc6nWaGzWujmrE6jkSY9bpeGUdRIREqotkk8vL6yPQzXezAPLfUkHkf2fUpZpElysC5Oq4%3D"}]}', 'cf-cache-status': 'DYNAMIC', 'Content-Encoding': 'gzip', 'Server': 'cloudflare', 'CF-RAY': '9c7a39a759b7a4eb-MIA', 'alt-svc': 'h3=":443"; ma=86400'} 
  body={"id":1,"title":"Producto PUT Test","price":30,"description":999777,"image":"https://i.pravatar.cc","category":"electronics"} 
  </msg>
-<msg time="2026-01-31T10:42:29.082057" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+<msg time="2026-02-02T09:02:15.739325" level="INFO">C:\Users\PCSTT\Documents\AutomatizacionReto\venv\Lib\site-packages\urllib3\connectionpool.py:1097: InsecureRequestWarning: Unverified HTTPS request is being made to host 'fakestoreapi.com'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
   warnings.warn(</msg>
-<msg time="2026-01-31T10:42:29.082633" level="INFO">${response} = &lt;Response [200]&gt;</msg>
+<msg time="2026-02-02T09:02:15.739677" level="INFO">${response} = &lt;Response [200]&gt;</msg>
 <var>${response}</var>
 <arg>fakestore</arg>
 <arg>/products/${product_id}</arg>
 <arg>json=${body}</arg>
 <arg>expected_status=any</arg>
 <doc>Sends a PUT request on a previously created HTTP Session.</doc>
-<status status="PASS" start="2026-01-31T10:42:28.761967" elapsed="0.320749"/>
+<status status="PASS" start="2026-02-02T09:02:15.413560" elapsed="0.326160"/>
 </kw>
 <if>
 <branch type="IF" condition="${response.status_code} == 200">
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:29.084619" level="INFO">ATENCIÓN EXISTE UN BUG: API actualiza producto inválido</msg>
+<msg time="2026-02-02T09:02:15.740819" level="INFO">ATENCIÓN EXISTE UN BUG: API actualiza producto inválido</msg>
 <arg>ATENCIÓN EXISTE UN BUG: API actualiza producto inválido</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:29.084357" elapsed="0.000383"/>
+<status status="PASS" start="2026-02-02T09:02:15.740662" elapsed="0.000228"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
-<msg time="2026-01-31T10:42:29.085992" level="INFO">Response body: {'id': 1, 'title': 'Producto PUT Test', 'price': 30, 'description': 999777, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
+<msg time="2026-02-02T09:02:15.741601" level="INFO">Response body: {'id': 1, 'title': 'Producto PUT Test', 'price': 30, 'description': 999777, 'image': 'https://i.pravatar.cc', 'category': 'electronics'}</msg>
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="PASS" start="2026-01-31T10:42:29.085000" elapsed="0.001106"/>
+<status status="PASS" start="2026-02-02T09:02:15.741040" elapsed="0.000625"/>
 </kw>
-<status status="PASS" start="2026-01-31T10:42:29.083143" elapsed="0.003078"/>
+<status status="PASS" start="2026-02-02T09:02:15.739980" elapsed="0.001750"/>
 </branch>
 <branch type="ELSE IF" condition="${response.status_code} == 400 or ${response.status_code} == 404">
 <kw name="Log" owner="BuiltIn">
 <arg>OK: API rechaza correctamente la actualización inválida</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:29.086563" elapsed="0.000068"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.741924" elapsed="0.000037"/>
 </kw>
 <kw name="Log" owner="BuiltIn">
 <arg>Response body: ${response.json()}</arg>
 <doc>Logs the given message with the given level.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:29.086862" elapsed="0.000065"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.742096" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:29.086325" elapsed="0.000704"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.741786" elapsed="0.000402"/>
 </branch>
 <branch type="ELSE">
 <kw name="Fail" owner="BuiltIn">
 <arg>Status inesperado en PUT: ${response.status_code}</arg>
 <doc>Fails the test with the given message and optionally alters its tags.</doc>
-<status status="NOT RUN" start="2026-01-31T10:42:29.087399" elapsed="0.000072"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.742356" elapsed="0.000036"/>
 </kw>
-<status status="NOT RUN" start="2026-01-31T10:42:29.087121" elapsed="0.000472"/>
+<status status="NOT RUN" start="2026-02-02T09:02:15.742239" elapsed="0.000211"/>
 </branch>
-<status status="PASS" start="2026-01-31T10:42:29.083083" elapsed="0.004594"/>
+<status status="PASS" start="2026-02-02T09:02:15.739942" elapsed="0.002556"/>
 </if>
 <arg>${ID}</arg>
 <arg>data/productput_wrong_type.json</arg>
 <doc>Esta keyword sirve para validar el metodo put cuando falla</doc>
-<status status="PASS" start="2026-01-31T10:42:28.754767" elapsed="0.333037"/>
+<status status="PASS" start="2026-02-02T09:02:15.409893" elapsed="0.332677"/>
 </kw>
 <doc>CP12 Actualizar producto con tipo de dato incorrecto</doc>
-<status status="PASS" start="2026-01-31T10:42:28.753237" elapsed="0.335110"/>
+<status status="PASS" start="2026-02-02T09:02:15.409070" elapsed="0.333842"/>
 </test>
 <doc>Pruebas de API con Robot Framework - Reto - David Santiago Vallejo Gaitan</doc>
-<status status="PASS" start="2026-01-31T10:42:28.051334" elapsed="1.038267"/>
+<status status="PASS" start="2026-02-02T09:02:14.771769" elapsed="0.972215"/>
 </suite>
-<status status="PASS" start="2026-01-31T10:42:24.111655" elapsed="4.980092"/>
+<status status="PASS" start="2026-02-02T09:02:10.462033" elapsed="5.283543"/>
 </suite>
 <statistics>
 <total>

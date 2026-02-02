@@ -8,11 +8,12 @@ Resource    ../Resources/keywords.robot
 *** Test Cases ***
 Create Product Successfully
     [Documentation]    CP7 Crear un producto correctamente
-    Create Session To FakeStore
+    Given Create Session To FakeStore
     ${body}=    Read JSON File    data/product_valid.json
+    #When creating a new product
     ${response}=    POST On Session    fakestore    /products    json=${body}
-    Should Be Equal As Integers    ${response.status_code}    201
-    Log    ${response.json()}
+    Then Should Be Equal As Integers    ${response.status_code}    201
+    And Log    ${response.json()}
 
 Create Product With Extra Field
     [Documentation]    CP8 Crear producto con campo adicional no esperado
